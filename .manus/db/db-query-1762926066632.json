@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE companies SET pin = '1231' WHERE code = 'TFM';\nUPDATE companies SET pin = '1232' WHERE code = 'KCC';\nUPDATE companies SET pin = '1234' WHERE code = 'KAMOA';\nUPDATE companies SET pin = '1235' WHERE code = 'MMG';\nUPDATE companies SET pin = '1236' WHERE code = 'MMI';\nUPDATE companies SET pin = '1237' WHERE code = 'METACOL';\nUPDATE companies SET pin = '1238' WHERE code = 'SICOMINES';\nUPDATE companies SET pin = '1239' WHERE code = 'BOSS';\nUPDATE companies SET pin = '1240' WHERE code = 'RUASHI';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.dc127998428b --database cVhJedrPAZv5vEJ9LZvuGf --execute UPDATE companies SET pin = '1231' WHERE code = 'TFM';\nUPDATE companies SET pin = '1232' WHERE code = 'KCC';\nUPDATE companies SET pin = '1234' WHERE code = 'KAMOA';\nUPDATE companies SET pin = '1235' WHERE code = 'MMG';\nUPDATE companies SET pin = '1236' WHERE code = 'MMI';\nUPDATE companies SET pin = '1237' WHERE code = 'METACOL';\nUPDATE companies SET pin = '1238' WHERE code = 'SICOMINES';\nUPDATE companies SET pin = '1239' WHERE code = 'BOSS';\nUPDATE companies SET pin = '1240' WHERE code = 'RUASHI';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 270
+}

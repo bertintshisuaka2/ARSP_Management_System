@@ -1,0 +1,9 @@
+{
+  "query": "UPDATE companies SET pin = CASE \n  WHEN code = 'TFM' THEN '1231'\n  WHEN code = 'KCC' THEN '1232'\n  WHEN code = 'KAMOA' THEN '1234'\n  WHEN code = 'MMG' THEN '1235'\n  WHEN code = 'MMI' THEN '1236'\n  WHEN code = 'METACOL' THEN '1237'\n  WHEN code = 'SICOMINES' THEN '1238'\n  WHEN code = 'BOSS' THEN '1239'\n  WHEN code = 'RUASHI' THEN '1240'\nEND WHERE code IN ('TFM', 'KCC', 'KAMOA', 'MMG', 'MMI', 'METACOL', 'SICOMINES', 'BOSS', 'RUASHI');",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.dc127998428b --database cVhJedrPAZv5vEJ9LZvuGf --execute UPDATE companies SET pin = CASE \n  WHEN code = 'TFM' THEN '1231'\n  WHEN code = 'KCC' THEN '1232'\n  WHEN code = 'KAMOA' THEN '1234'\n  WHEN code = 'MMG' THEN '1235'\n  WHEN code = 'MMI' THEN '1236'\n  WHEN code = 'METACOL' THEN '1237'\n  WHEN code = 'SICOMINES' THEN '1238'\n  WHEN code = 'BOSS' THEN '1239'\n  WHEN code = 'RUASHI' THEN '1240'\nEND WHERE code IN ('TFM', 'KCC', 'KAMOA', 'MMG', 'MMI', 'METACOL', 'SICOMINES', 'BOSS', 'RUASHI');",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 58
+}

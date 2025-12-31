@@ -1,0 +1,73 @@
+{
+  "query": "SELECT id, name, code, pin, status FROM companies ORDER BY id;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 1bm1SSQvxoeV96i.dc127998428b --database cVhJedrPAZv5vEJ9LZvuGf --execute SELECT id, name, code, pin, status FROM companies ORDER BY id;",
+  "rows": [
+    {
+      "id": "1",
+      "name": "Tenke Fungurume Mining",
+      "code": "TFM",
+      "pin": "1231",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "Kamoto Copper Company",
+      "code": "KCC",
+      "pin": "1232",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Kamoa Copper",
+      "code": "KAMOA",
+      "pin": "1234",
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "MMG Kinsevere",
+      "code": "MMG",
+      "pin": "1235",
+      "status": "active"
+    },
+    {
+      "id": "5",
+      "name": "Mutanda Mining",
+      "code": "MMI",
+      "pin": "1236",
+      "status": "active"
+    },
+    {
+      "id": "6",
+      "name": "Metacol Mining",
+      "code": "METACOL",
+      "pin": "1237",
+      "status": "active"
+    },
+    {
+      "id": "7",
+      "name": "Sicomines",
+      "code": "SICOMINES",
+      "pin": "1238",
+      "status": "active"
+    },
+    {
+      "id": "8",
+      "name": "Boss Mining",
+      "code": "BOSS",
+      "pin": "1239",
+      "status": "active"
+    },
+    {
+      "id": "9",
+      "name": "Ruashi Mining",
+      "code": "RUASHI",
+      "pin": "1240",
+      "status": "active"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\tname\tcode\tpin\tstatus\n1\tTenke Fungurume Mining\tTFM\t1231\tactive\n2\tKamoto Copper Company\tKCC\t1232\tactive\n3\tKamoa Copper\tKAMOA\t1234\tactive\n4\tMMG Kinsevere\tMMG\t1235\tactive\n5\tMutanda Mining\tMMI\t1236\tactive\n6\tMetacol Mining\tMETACOL\t1237\tactive\n7\tSicomines\tSICOMINES\t1238\tactive\n8\tBoss Mining\tBOSS\t1239\tactive\n9\tRuashi Mining\tRUASHI\t1240\tactive\n",
+  "stderr": "",
+  "execution_time_ms": 50
+}
